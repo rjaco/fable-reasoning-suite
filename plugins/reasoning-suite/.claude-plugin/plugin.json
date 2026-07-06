@@ -1,0 +1,6 @@
+{
+  "name": "reasoning-suite",
+  "description": "26-skill reasoning harness distilled from Claude Fable 5: task decomposition, self-verification, root-cause diagnosis, multi-model handoffs, loop engineering, context economy, inter-session memory, operational safety, and self-improving skills. Boosts weaker models with stronger reasoning discipline.",
+  "version": "1.0.0",
+  "author": { "name": "Rodrigo Rocha" }
+}

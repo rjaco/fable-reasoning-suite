@@ -1,0 +1,11 @@
+{
+  "name": "fable-reasoning-suite",
+  "owner": { "name": "Rodrigo Rocha" },
+  "plugins": [
+    {
+      "name": "reasoning-suite",
+      "source": "./plugins/reasoning-suite",
+      "description": "Reasoning harness: 26 meta-cognition and workflow skills with a routing orchestrator."
+    }
+  ]
+}
